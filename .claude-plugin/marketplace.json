@@ -1,0 +1,12 @@
+{
+  "name": "sportyplus",
+  "owner": { "name": "Inspirium d.o.o.", "url": "https://www.sporty.plus" },
+  "metadata": { "description": "SportyPlus plugins for Claude: run your sports club from Claude." },
+  "plugins": [
+    {
+      "name": "sportyplus",
+      "source": "./plugins/sportyplus",
+      "description": "Run your sports club from Claude: courts, bookings, members, coaches and school groups on SportyPlus."
+    }
+  ]
+}

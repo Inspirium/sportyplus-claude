@@ -1,0 +1,21 @@
+{
+  "name": "sportyplus",
+  "displayName": "SportyPlus",
+  "version": "0.1.0",
+  "description": "Run your sports club from Claude: courts, bookings, members, coaches and school groups on SportyPlus.",
+  "author": {
+    "name": "Inspirium d.o.o.",
+    "url": "https://www.sporty.plus"
+  },
+  "homepage": "https://docs.sporty.plus",
+  "license": "MIT",
+  "keywords": [
+    "sports",
+    "club",
+    "tennis",
+    "padel",
+    "booking",
+    "academy"
+  ],
+  "privacyPolicyUrl": "https://www.sporty.plus/privacy"
+}

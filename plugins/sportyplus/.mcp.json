@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "sportyplus": { "type": "http", "url": "https://api.sporty.plus/mcp" }
+  }
+}
