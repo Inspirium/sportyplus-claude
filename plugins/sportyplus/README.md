@@ -8,7 +8,7 @@ SportyPlus is the platform sports clubs run on. This plugin connects Claude Code
 - **book-for-a-group**: book courts for a member, a school group or a named hold, once or weekly.
 - **onboard-staff**: invite administrators and coaches, with the groups coaches train.
 
-Claude acts as you, in one club, and asks before changing anything that affects other people. It cannot take or record payments.
+Claude acts as you, in one club, and asks before changing anything that affects other people. It never charges a card or moves money. It can record a bank transfer against an order, as you can in the admin.
 
 Documentation: https://docs.sporty.plus/en/interface/settings/ai-agents
 

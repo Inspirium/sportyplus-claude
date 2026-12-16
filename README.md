@@ -9,6 +9,6 @@ The plugin is in [`plugins/sportyplus`](plugins/sportyplus). Install it in Claud
 /plugin install sportyplus@sportyplus
 ```
 
-Claude Code asks for a SportyPlus agent token for your club when you install; see the [plugin's README](plugins/sportyplus/README.md) for how to create one. The plugin cannot take or record payments.
+Claude Code asks for a SportyPlus agent token for your club when you install; see the [plugin's README](plugins/sportyplus/README.md) for how to create one. The plugin never charges a card or moves money.
 
 Privacy: https://www.sporty.plus/privacy
