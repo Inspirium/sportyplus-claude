@@ -8,25 +8,25 @@ SportyPlus is the platform sports clubs run on. This plugin connects Claude Code
 - **book-for-a-group**: book courts for a member, a school group or a named hold, once or weekly.
 - **onboard-staff**: invite administrators and coaches, with the groups coaches train.
 
-Claude acts as you, in one club, and asks before changing anything that affects other people. It never charges a card or moves money. It can record a bank transfer against an order, as you can in the admin.
+Claude acts as you, in one club, and is told to confirm bookings, emails, notices, publishing, prices and access changes before making them; attendance, arrivals and ticket check-ins are recorded directly. It never charges a card or takes a payment. Some actions move money as the admin does: cancelling a booking refunds its players to their club wallets, importing members can give them opening wallet credit, and a bank transfer can be recorded as paying an order.
 
 Documentation: https://docs.sporty.plus/en/interface/settings/ai-agents
 
 ## What the SportyPlus tools can do
 
-The plugin connects to the SportyPlus server at `https://api.sporty.plus/mcp`. Its tools read and change one club's records, with the same rights as the administrator whose token it uses, and everything they change is recorded in the club's change log under that administrator's name. Claude asks before any of the actions below. In plain words, the tools can:
+The plugin connects to the SportyPlus server at `https://api.sporty.plus/mcp`. Its tools read and change one club's records, with the same rights as the administrator whose token it uses, and everything they change is recorded in the club's change log under that administrator's name. Claude is told to confirm the actions below before taking them. In plain words, the tools can:
 
 - **Send messages to people.** Email campaigns to members (`send_club_email`, `send_club_email_test`); school notices to students and their parents or guardians, in the member app with a push notification and by email (`send_notice`); permission slips and reminders to sign them (`send_permission_request`, `remind_permission_request`); payment reminders, orders and invoices by email (`send_order_reminder`, `remind_subscription_payment`, `resend_order_email`, `resend_invoice`); invitations to administer or coach, and to events (`add_club_admin`, `add_club_coach`, `resend_invitation`, `invite_to_event`). Booking changes and decisions on join, enrolment and competition requests notify the people they concern.
 - **Publish.** Posts to the club's connected social media accounts (`create_social_post`); news posts, website pages, FAQ entries and homepage sections on the club's website; events, tickets, shop products, coach pages and competitions in the member app (`set_news_post_status`, `set_website_page_status`, `set_event_status`, `set_coach_page_status`, `update_shop_product` and others).
 - **Delete or cancel.** Cancel and move bookings (`cancel_reservation`, `move_reservation`, `clear_league_schedule`); delete an empty school group (`delete_school_group`); remove court hours, competition stages, FAQ entries and mailing-list subscribers; end or cancel memberships and subscriptions (`end_membership`, `cancel_subscription`); withdraw students from groups; archive pages, posts and products.
-- **Money.** Set prices and fees; issue a month's school orders (`issue_academy_orders`); record a bank transfer as paying an order (`match_bank_payment`, `confirm_bank_proposals`); pause, resume and cancel billing. The tools **never charge a card, refund or move money**; members pay the club as they always do.
+- **Money.** Set prices and fees; issue a month's school orders (`issue_academy_orders`); record a bank transfer as paying an order (`match_bank_payment`, `confirm_bank_proposals`); pause, resume and cancel billing. Cancelling a booking (`cancel_reservation`) refunds its players to their club wallets, as a cancellation at the desk does, and importing members (`import_members`) can give them opening wallet credit. The tools **never charge a card, take a payment or refund to a card**; members pay the club as they always do.
 - **Change access.** Add and remove club administrators and coaches (`add_club_admin`, `remove_club_admin`, `add_club_coach`, `revoke_invitation`); let people join or remove them (`approve_join_request`, `reject_join_request`, `remove_member`); give, change and end memberships and their booking rules; change club-wide booking rules (`update_booking_rules`).
 
 The tools cannot delete a member's account, read card details, or reach a club the connected administrator does not run.
 
 ## Children's data
 
-Many clubs on SportyPlus run schools for children. Through the plugin, the club's staff can read and change the school's own records about the children it teaches: their names and dates of birth, the groups they train in, attendance, enrolment, orders and billing, certificates, whether a permission slip is signed, and their parents' or guardians' names and contact details. The tools do not return medical documents or the answers on permission slips, which can hold health information; those are read in the SportyPlus admin only.
+Many clubs on SportyPlus run schools for children. Through the plugin, the club's staff can read and change the school's own records about the children it teaches: their names and dates of birth, the groups they train in, attendance, enrolment, orders and billing, certificates, whether a permission slip is signed, and their parents' or guardians' names and contact details. The tools do not return medical documents or the answers on permission slips, which can hold health information; those are read in the SportyPlus admin only. An enrolment request (`get_enrolment_request`) does include the parent's answers to the club's own form questions, so it can hold health details if the club asked for them.
 
 How this data is used:
 
