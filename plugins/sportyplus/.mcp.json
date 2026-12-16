@@ -1,5 +1,11 @@
 {
   "mcpServers": {
-    "sportyplus": { "type": "http", "url": "https://api.sporty.plus/mcp" }
+    "sportyplus": {
+      "type": "http",
+      "url": "https://api.sporty.plus/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.sportyplus_token}"
+      }
+    }
   }
 }

@@ -1,13 +1,13 @@
 {
   "name": "sportyplus",
   "displayName": "SportyPlus",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Run your sports club from Claude: courts, bookings, members, coaches and school groups on SportyPlus.",
   "author": {
     "name": "Inspirium d.o.o.",
     "url": "https://www.sporty.plus"
   },
-  "homepage": "https://docs.sporty.plus",
+  "homepage": "https://docs.sporty.plus/en/interface/settings/ai-agents",
   "license": "MIT",
   "keywords": [
     "sports",
@@ -17,5 +17,18 @@
     "booking",
     "academy"
   ],
-  "privacyPolicyUrl": "https://www.sporty.plus/privacy"
+  "privacyPolicyUrl": "https://www.sporty.plus/privacy",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.sporty.plus/en/interface/settings/ai-agents",
+  "supportUrl": "https://www.sporty.plus/contact",
+  "termsOfServiceUrl": "https://www.sporty.plus/terms",
+  "userConfig": {
+    "sportyplus_token": {
+      "type": "string",
+      "title": "SportyPlus agent token",
+      "description": "A token for one club, from the SportyPlus admin: Club Admin → Settings → AI agents → Create token.",
+      "sensitive": true,
+      "required": true
+    }
+  }
 }
