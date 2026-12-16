@@ -11,4 +11,6 @@ The plugin is in [`plugins/sportyplus`](plugins/sportyplus). Install it in Claud
 
 Claude Code asks for a SportyPlus agent token for your club when you install; see the [plugin's README](plugins/sportyplus/README.md) for how to create one. The plugin never charges a card or moves money.
 
+The plugin's [README](plugins/sportyplus/README.md) says in plain words what the SportyPlus tools can do (send, publish, delete or cancel, money, and change access), how children's data in a club's school is used, and what players are told about court cameras.
+
 Privacy: https://www.sporty.plus/privacy
